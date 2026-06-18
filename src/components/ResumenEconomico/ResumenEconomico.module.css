@@ -1,0 +1,54 @@
+.cardHeader {
+  background: linear-gradient(to bottom, #e8e8e8, #d8d8d8);
+  font-size: 12px;
+  font-weight: 600;
+  color: #333;
+  padding: 7px 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.card {
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  padding: 10px 14px;
+  background-color: #f8f9fa;
+}
+
+.cardLabel {
+  font-size: 10px;
+  color: #6c757d;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  margin-bottom: 6px;
+}
+
+.cardValue {
+  font-size: 16px;
+  font-weight: 500;
+  color: #1c5191;
+}
+
+.cardDiscount { background-color: #fff8e1; border-color: #ffc107; }
+.cardDiscount .cardLabel { color: #7a5c00; }
+.cardDiscount .cardValue { color: #b7770d; }
+
+.cardEmpty { opacity: 0.4; }
+
+.ivaValue { color: #e67e22; }
+
+.cardGrand { background-color: #1c5191; border-color: #1c5191; }
+.cardGrand .cardLabel { color: #a0bfdf; }
+.cardGrand .cardValue { color: #fff; font-size: 18px; }
+
+.nota {
+  display: block;
+  color: #aaa;
+  font-style: italic;
+  font-size: 10px;
+}

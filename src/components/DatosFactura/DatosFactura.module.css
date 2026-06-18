@@ -1,0 +1,59 @@
+.cardHeader {
+  background: linear-gradient(to bottom, #e8e8e8, #d8d8d8);
+  font-size: 12px;
+  font-weight: 600;
+  color: #333;
+  padding: 7px 12px;
+}
+
+.row {
+  display: flex;
+  align-items: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  font-size: 11px;
+  color: #666;
+  font-weight: 500;
+  margin-bottom: 0;
+}
+
+.fieldInline {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.inputNarrow {
+  width: 90px;
+}
+.inputXnarrow {
+  width: 60px;
+}
+.inputWide {
+  width: 220px;
+}
+
+.descBadge {
+  background-color: #ffc107;
+  color: #7a5c00;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-left: auto;
+  align-items: center;
+}
